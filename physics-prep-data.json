@@ -1,0 +1,514 @@
+{
+ "start": "2026-12-07",
+ "deadline": "2028-09-01",
+ "target": 13,
+ "theme": "light",
+ "sched": [
+  [
+   "Mathematics",
+   2
+  ],
+  [
+   "Mathematics",
+   2
+  ],
+  [
+   "Physics",
+   2
+  ],
+  [
+   "Mathematics",
+   2
+  ],
+  [
+   "Physics / Python",
+   2
+  ],
+  [
+   "Problem Sets + Weekly Assessment",
+   3
+  ],
+  [
+   "Rest / Recovery",
+   0
+  ]
+ ],
+ "st": {
+  "w1": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w2": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w3": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w4": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w5": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w6": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w7": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w8": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w9": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w10": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "pf": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w11": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w12": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w13": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w14": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w15": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w16": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w17": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w18": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w19": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w20": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w21": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w22": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w23": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w24": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w25": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w26": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w27": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w28": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w29": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w30": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w31": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w32": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w33": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w34": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w35": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w36": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w37": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w38": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w39": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w40": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w41": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w42": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w43": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w44": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w45": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w46": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w47": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w48": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w49": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w50": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w51": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w52": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w53": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w54": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w55": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w56": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w57": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w58": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w59": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w60": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w61": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w62": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w63": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w64": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w65": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w66": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w67": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w68": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w69": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w70": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w71": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w72": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w73": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w74": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "c0": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w75": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w76": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w77": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w78": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w79": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w80": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w81": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w82": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w83": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w84": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w85": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w86": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w87": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w88": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w89": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "w90": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  },
+  "final": {
+   "status": "Not Started",
+   "subs": {},
+   "sc": []
+  }
+ },
+ "log": {},
+ "extra": {},
+ "notes": [],
+ "proj": {},
+ "tg": {},
+ "gh": {
+  "repo": "yLnda78/physics",
+  "path": "physics-prep-data.json",
+  "auto": true,
+  "last": "6/12/2026, 18.59.05"
+ }
+}
