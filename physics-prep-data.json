@@ -2,7 +2,7 @@
  "start": "2026-12-07",
  "deadline": "2028-09-01",
  "target": 13,
- "theme": "light",
+ "theme": "dark",
  "sched": [
   [
    "Mathematics",
@@ -509,6 +509,6 @@
   "repo": "yLnda78/physics",
   "path": "physics-prep-data.json",
   "auto": true,
-  "last": "6/12/2026, 18.59.19"
+  "last": "6/12/2026, 19.02.34"
  }
 }
