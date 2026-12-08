@@ -36,7 +36,9 @@
  "st": {
   "w1": {
    "status": "In Progress",
-   "subs": {},
+   "subs": {
+    "0": true
+   },
    "sc": [],
    "done": "",
    "act": "0"
@@ -511,6 +513,6 @@
   "repo": "yLnda78/physics",
   "path": "physics-prep-data.json",
   "auto": true,
-  "last": "8/12/2026, 19.23.55"
+  "last": "8/12/2026, 19.36.03"
  }
 }
